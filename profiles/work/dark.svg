@@ -316,7 +316,7 @@
             <!-- Star Folder Icon -->
             <path d="M 8 12 L 18 12 L 22 16 L 36 16 L 36 32 L 8 32 Z" fill="#f59e0b" stroke="#d97706" />
             <text x="44" y="20" font-family="'Segoe UI', Tahoma, sans-serif" font-size="11" font-weight="bold" fill="#0f172a">Stars &amp; Badges</text>
-            <text x="44" y="32" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">473 Stars Earned</text>
+            <text x="44" y="32" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">478 Stars Earned</text>
           </g>
 
           <!-- Followers / Network Folder -->
@@ -326,7 +326,7 @@
             <rect x="10" y="12" width="22" height="16" rx="2" fill="#3b82f6" stroke="#1d4ed8" />
             <circle cx="21" cy="20" r="3" fill="#ffffff" />
             <text x="44" y="20" font-family="'Segoe UI', Tahoma, sans-serif" font-size="11" font-weight="bold" fill="#0f172a">Workgroup</text>
-            <text x="44" y="32" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">155 Followers</text>
+            <text x="44" y="32" font-family="'Segoe UI', Tahoma, sans-serif" font-size="9.5" fill="#64748b">156 Followers</text>
           </g>
         </g>
       </g>
@@ -487,7 +487,7 @@
               My GitHub Artwork 🎨
             </text>
             <text y="24" font-family="'Courier New', Courier, monospace" font-size="12" fill="#475569">
-              Total Stars: 473 • Repos: 3 Displayed
+              Total Stars: 478 • Repos: 3 Displayed
             </text>
 
             <g transform="translate(0, 44)">
@@ -503,7 +503,7 @@
                       </text>
                       <polygon points="20,65 24,73 33,73 26,79 29,88 20,83 12,88 15,79 8,73 17,73" fill="#eab308" stroke="#ca8a04" />
                       <text x="38" y="80" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#b45309">
-                        ★ 354 Stars
+                        ★ 359 Stars
                       </text>
                     </g>
                   
@@ -808,6 +808,7 @@
           <rect x="422" y="147" width="8" height="2" fill="#000000" />
         
           <rect x="440" y="132" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
+          <text x="447" y="148" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#008000">2</text>
         
           <rect x="66" y="154" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
           <line x1="66" y1="154" x2="86" y2="154" stroke="#ffffff" stroke-width="2" />
@@ -1174,7 +1175,11 @@
           <rect x="400" y="235" width="8" height="2" fill="#000000" />
         
           <rect x="418" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
-          <text x="425" y="236" font-family="'Lucida Console', Monaco, monospace" font-size="14" font-weight="900" fill="#000080">4</text>
+          <line x1="418" y1="220" x2="438" y2="220" stroke="#ffffff" stroke-width="2" />
+          <line x1="418" y1="220" x2="418" y2="240" stroke="#ffffff" stroke-width="2" />
+          <polygon points="424,224 432,228 424,232" fill="#ff0000" />
+          <line x1="424" y1="224" x2="424" y2="237" stroke="#000000" stroke-width="1.5" />
+          <rect x="422" y="235" width="8" height="2" fill="#000000" />
         
           <rect x="440" y="220" width="21" height="21" fill="#c0c0c0" stroke="#808080" />
         
@@ -1182,7 +1187,7 @@
 
         <!-- Bottom Game Stats Caption -->
         <text x="248" y="238" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#1e293b" text-anchor="middle">
-          🏆 Victory! 3089 Annual Commits Swept without detonating bugs.
+          🏆 Victory! 3004 Annual Commits Swept without detonating bugs.
         </text>
       </g>
     </svg>
